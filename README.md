@@ -243,5 +243,4 @@ Always:
 - Do your own research (DYOR)
 
 ---
-
 **Happy Trading! 📈**
